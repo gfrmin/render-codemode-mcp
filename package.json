@@ -33,7 +33,7 @@
   "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/guyfreeman/render-codemode-mcp.git"
+    "url": "git+https://github.com/gfrmin/render-codemode-mcp.git"
   },
   "engines": {
     "node": ">=20"
